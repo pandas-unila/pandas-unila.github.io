@@ -21,7 +21,7 @@ title: "PANDAS Lab"
     <p class="section-label">About</p>
   </div>
   <div>
-    <h2>From data to experiments.</h2>
+    <h2>From data to experiments</h2>
     <p>
       PANDAS Lab brings together machine learning, materials science, chemical
       engineering, and laboratory automation to accelerate materials research.

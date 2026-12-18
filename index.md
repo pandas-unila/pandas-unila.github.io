@@ -5,10 +5,10 @@ title: "PANDAS Lab"
 
 <section class="hero">
   <p class="eyebrow">PANDAS LAB · UNILA</p>
-  <h1>AI-driven materials discovery, synthesis, and autonomous experimentation.</h1>
+  <h1>AI-driven materials discovery, synthesis, and applications </h1>
   <p class="lead">
-    We develop data-driven and autonomous approaches for the discovery, synthesis,
-    characterization, and optimization of advanced materials.
+    We develop data-driven approaches for the discovery, synthesis,
+    characterization, optimization, and application of advanced materials.
   </p>
   <div class="hero-links">
     <a class="button" href="{{ '/research/' | relative_url }}">Our research</a>

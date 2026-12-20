@@ -398,6 +398,15 @@ nav a:hover, .text-link:hover { color: var(--accent); }
   display: block;
 }
 
+.pi-photo {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 16px;
+  display: block;
+}
+
 .person-card h3 {
   font-size: 1.05rem;
   margin-bottom: 6px;

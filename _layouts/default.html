@@ -17,7 +17,11 @@
 
 <body>
 
-  {% assign current_lang = page.lang | default: site.lang | default: 'en' %}
+  {% assign current_lang = 'en' %}
+
+  {% if page.url contains '/pt/' %}
+    {% assign current_lang = 'pt' %}
+  {% endif %}
 
   <header class="site-header">
     <div class="container nav-wrap">

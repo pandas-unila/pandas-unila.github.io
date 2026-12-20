@@ -67,7 +67,7 @@ permalink: /people/
   </div>
 
   <div class="person-card">
-    <img src="https://pandas-unila.github.io/images/Verónica.jpeg"
+    <img src="https://pandas-unila.github.io/images/Veronica.jpeg"
          alt="Verónica Jazmín Rivas Benítez"
          class="person-photo">
     <h3>Verónica Jazmín Rivas Benítez</h3>

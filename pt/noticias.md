@@ -2,7 +2,7 @@
 layout: page
 title: "Notícias"
 lang: pt
-permalink: /news/
+permalink: pt/noticias/
 ---
 
 ## 2026

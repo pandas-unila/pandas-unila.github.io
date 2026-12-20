@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Projects"
-permalink: /projects/
+title: "Projetos"
+lang: pt
+permalink: pt/projetos/
 ---
 
 ## Descoberta Autônoma de Materiais {#autonomous-materials-discovery}

@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Research"
-permalink: /research/
+title: "Pesquisa"
+lang: pt
+permalink: pt/pesquisa/
 ---
 
 Nossa pesquisa combina ciência dos materiais, engenharia química, aprendizado de máquina e automação laboratorial. Nosso objetivo central é tornar a descoberta experimental mais eficiente, mantendo uma conexão estreita com a compreensão dos fenômenos físicos.

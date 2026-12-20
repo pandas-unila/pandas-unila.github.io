@@ -1,3 +1,10 @@
+---
+layout: page
+title: "Publicações"
+lang: pt
+permalink: pt/publicacoes/
+---
+
 Uma seleção de publicações e manuscritos do PANDAS Lab e do Prof. Fábio Baum.
 
 ## 2025

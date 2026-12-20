@@ -2,7 +2,8 @@
 layout: page
 title: "Contato"
 lang: pt
-permalink: pt/contato/
+permalink: /pt/contato/
+translation_url: /contact/
 ---
 
 ## PANDAS Lab

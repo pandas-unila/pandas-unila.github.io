@@ -31,7 +31,7 @@ permalink: /people/
 <div class="people-grid">
 
   <div class="person-card">
-    <img src=""
+    <img src="https://pandas-unila.github.io/images/giovana-provisoria.jpg"
          alt="Giovana da Costa Mattje"
          class="person-photo">
     <h3>Giovana da Costa Mattje</h3>

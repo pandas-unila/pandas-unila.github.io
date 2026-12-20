@@ -1,6 +1,7 @@
 ---
 layout: home
 title: "PANDAS Lab"
+lang: en
 ---
 
 <section class="hero">

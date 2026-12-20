@@ -15,7 +15,7 @@ translation_url: /people/
     <img
       src="https://pandas-unila.github.io/images/fabiobaum.jpeg"
       alt="Fábio Baum"
-      class="person-photo"
+      class="pi-photo"
     >
     <h3>Fábio Baum</h3>
     <p class="person-role">Coordenador</p>

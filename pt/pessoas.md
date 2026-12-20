@@ -1,3 +1,4 @@
+
 ---
 layout: page
 title: "Equipe"
@@ -9,11 +10,12 @@ translation_url: /people/
 ## Coordenador
 
 <div class="people-grid">
+
   <div class="person-card">
     <img
       src="https://pandas-unila.github.io/images/fabiobaum.jpeg"
       alt="Fábio Baum"
-      class="pi-photo"
+      class="person-photo"
     >
     <h3>Fábio Baum</h3>
     <p class="person-role">Coordenador</p>
@@ -24,54 +26,65 @@ translation_url: /people/
       <a href="https://github.com/fabio-baum">GitHub</a>
     </p>
   </div>
+
 </div>
 
-## Estudantes and pesquisadores
+## Estudantes e pesquisadores
 
 ### Estudantes (Iniciação Científica)
 
 <div class="people-grid">
 
   <div class="person-card">
-    <img src="https://pandas-unila.github.io/images/giovana-provisoria.jpg"
-         alt="Giovana da Costa Mattje"
-         class="person-photo">
+    <img
+      src="https://pandas-unila.github.io/images/giovana-provisoria.jpg"
+      alt="Giovana da Costa Mattje"
+      class="person-photo"
+    >
     <h3>Giovana da Costa Mattje</h3>
     <p class="person-role">Estudante de Ensino Médio (PIBIC-EM)</p>
     <p>Colégio Estadual Professor Mariano Camilo Paganoto</p>
   </div>
 
   <div class="person-card">
-    <img src="https://pandas-unila.github.io/images/Ivan Marcelo.jpeg"
-         alt="Ivan Marcelo dos Santos Schlosser"
-         class="person-photo">
+    <img
+      src="https://pandas-unila.github.io/images/Ivan%20Marcelo.jpeg"
+      alt="Ivan Marcelo dos Santos Schlosser"
+      class="person-photo"
+    >
     <h3>Ivan Marcelo dos Santos Schlosser</h3>
     <p class="person-role">Estudante de Engenharia Química</p>
     <p>UNILA</p>
   </div>
 
   <div class="person-card">
-    <img src="https://pandas-unila.github.io/images/Nathaly.jpeg"
-         alt="Nathaly Stefania Lou Valinotti"
-         class="person-photo">
+    <img
+      src="https://pandas-unila.github.io/images/Nathaly.jpeg"
+      alt="Nathaly Stefania Lou Valinotti"
+      class="person-photo"
+    >
     <h3>Nathaly Stefania Lou Valinotti</h3>
     <p class="person-role">Estudante de Engenharia Química</p>
     <p>UNILA</p>
   </div>
 
   <div class="person-card">
-    <img src="https://pandas-unila.github.io/images/Thiago 2.jpeg"
-         alt="Thiago Rafael Pereira"
-         class="person-photo">
+    <img
+      src="https://pandas-unila.github.io/images/Thiago%202.jpeg"
+      alt="Thiago Rafael Pereira"
+      class="person-photo"
+    >
     <h3>Thiago Rafael Pereira</h3>
-    <p class="person-role">Estudante de Engenharia Química/p>
+    <p class="person-role">Estudante de Engenharia Química</p>
     <p>UNILA</p>
   </div>
 
   <div class="person-card">
-    <img src="https://pandas-unila.github.io/images/Veronica.jpeg"
-         alt="Verónica Jazmín Rivas Benítez"
-         class="person-photo">
+    <img
+      src="https://pandas-unila.github.io/images/Veronica.jpeg"
+      alt="Verónica Jazmín Rivas Benítez"
+      class="person-photo"
+    >
     <h3>Verónica Jazmín Rivas Benítez</h3>
     <p class="person-role">Estudante de Engenharia Química</p>
     <p>UNILA</p>
@@ -81,23 +94,34 @@ translation_url: /people/
 
 ### Alumni
 
-### Anaylis Calvo Alfonso
-Estudante de Engenharia Química
-Universidade Federal da Integração Latino-Americana
+<div class="people-grid">
 
-### Maria Clara Oliveira Seghetto
-Estudante de Ensino Médio (PIBIC-EM)
-Colégio Estadual Carlos Zewe Coimbra
+  <div class="person-card">
+    <h3>Anaylis Calvo Alfonso</h3>
+    <p class="person-role">Engenharia Química</p>
+    <p>Universidade Federal da Integração Latino-Americana</p>
+  </div>
 
-### Karol Liseth González Morales
-Estudante de Engenharia Química
-Universidade Federal da Integração Latino-Americana
+  <div class="person-card">
+    <h3>Maria Clara Oliveira Seghetto</h3>
+    <p class="person-role">PIBIC-EM</p>
+    <p>Colégio Estadual Carlos Zewe Coimbra</p>
+  </div>
 
-### Maykell Hernan Narvaez Solorzano
-Estudante de Engenharia Civil de Infraestrutura
-Universidade Federal da Integração Latino-Americana
+  <div class="person-card">
+    <h3>Karol Liseth González Morales</h3>
+    <p class="person-role">Engenharia Química</p>
+    <p>Universidade Federal da Integração Latino-Americana</p>
+  </div>
 
+  <div class="person-card">
+    <h3>Maykell Hernan Narvaez Solorzano</h3>
+    <p class="person-role">Engenharia Civil de Infraestrutura</p>
+    <p>Universidade Federal da Integração Latino-Americana</p>
+  </div>
+
+</div>
 
 ### Colaboradores
 
-Add long-term collaborators and partner research groups here.
+Em breve.

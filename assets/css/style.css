@@ -422,3 +422,32 @@ nav a:hover, .text-link:hover { color: var(--accent); }
 .person-card p {
   font-size: 0.88rem;
 }
+
+
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  margin-left: 16px;
+  white-space: nowrap;
+}
+
+.language-switch a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.language-switch a:hover {
+  color: var(--accent);
+}
+
+.language-switch strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.language-switch span {
+  color: var(--muted);
+}
+

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Teaching"
+lang: en
 permalink: /teaching/
 ---
 

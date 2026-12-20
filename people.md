@@ -28,6 +28,55 @@ permalink: /people/
 
 ### Students
 
+<div class="people-grid">
+
+  <div class="person-card">
+    <img src=""
+         alt="Giovana da Costa Mattje"
+         class="person-photo">
+    <h3>Giovana da Costa Mattje</h3>
+    <p class="person-role">High School Student</p>
+    <p>Colégio Estadual Professor Mariano Camilo Paganoto</p>
+  </div>
+
+  <div class="person-card">
+    <img src="https://pandas-unila.github.io/images/Ivan Marcelo.jpeg"
+         alt="Ivan Marcelo dos Santos Schlosser"
+         class="person-photo">
+    <h3>Ivan Marcelo dos Santos Schlosser</h3>
+    <p class="person-role">Chemical Engineering Undergraduate Student</p>
+    <p>UNILA</p>
+  </div>
+
+  <div class="person-card">
+    <img src="https://pandas-unila.github.io/images/Nathaly.jpeg"
+         alt="Nathaly Stefania Lou Valinotti"
+         class="person-photo">
+    <h3>Nathaly Stefania Lou Valinotti</h3>
+    <p class="person-role">Chemical Engineering Undergraduate Student</p>
+    <p>UNILA</p>
+  </div>
+
+  <div class="person-card">
+    <img src="https://pandas-unila.github.io/images/Thiago 2.jpeg"
+         alt="Thiago Rafael Pereira"
+         class="person-photo">
+    <h3>Thiago Rafael Pereira</h3>
+    <p class="person-role">Chemical Engineering Undergraduate Student</p>
+    <p>UNILA</p>
+  </div>
+
+  <div class="person-card">
+    <img src="https://pandas-unila.github.io/images/Verónica.jpeg"
+         alt="Verónica Jazmín Rivas Benítez"
+         class="person-photo">
+    <h3>Verónica Jazmín Rivas Benítez</h3>
+    <p class="person-role">Chemical Engineering Undergraduate Student</p>
+    <p>UNILA</p>
+  </div>
+
+</div>
+
 ### Giovana da Costa Mattje
 High School Student
 Colégio Estadual Professor Mariano Camilo Paganoto

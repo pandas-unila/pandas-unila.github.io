@@ -77,7 +77,6 @@ translation_url: /people/
     <p>UNILA</p>
   </div>
 
-</div>
 
 ### Alumni
 

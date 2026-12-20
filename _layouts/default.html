@@ -1,19 +1,29 @@
+
 <!doctype html>
-<html lang="{{ site.lang | default: 'en' }}">
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
+
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
+
+  {% assign current_lang = page.lang | default: site.lang | default: 'en' %}
+
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="{{ '/' | relative_url }}">
+
+      <!-- Logo and lab name -->
+      <a class="brand" href="{% if current_lang == 'pt' %}{{ '/pt/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
         <img
           class="brand-logo"
           src="{{ '/assets/images/pandas_logo.png' | relative_url }}"
@@ -21,14 +31,49 @@
         >
         <span>PANDAS Lab</span>
       </a>
+
+      <!-- Navigation -->
       <nav>
-        <a href="{{ '/research/' | relative_url }}">Research</a>
-        <a href="{{ '/people/' | relative_url }}">People</a>
-        <a href="{{ '/publications/' | relative_url }}">Publications</a>
-        <a href="{{ '/projects/' | relative_url }}">Projects</a>
-        <a href="{{ '/news/' | relative_url }}">News</a>
-        <a href="{{ '/contact/' | relative_url }}">Contact</a>
+        {% if current_lang == 'pt' %}
+
+          <a href="{{ '/pt/pesquisa/' | relative_url }}">Pesquisa</a>
+          <a href="{{ '/pt/pessoas/' | relative_url }}">Equipe</a>
+          <a href="{{ '/pt/publicacoes/' | relative_url }}">Publicações</a>
+          <a href="{{ '/pt/projetos/' | relative_url }}">Projetos</a>
+          <a href="{{ '/pt/noticias/' | relative_url }}">Notícias</a>
+          <a href="{{ '/pt/contato/' | relative_url }}">Contato</a>
+
+        {% else %}
+
+          <a href="{{ '/research/' | relative_url }}">Research</a>
+          <a href="{{ '/people/' | relative_url }}">People</a>
+          <a href="{{ '/publications/' | relative_url }}">Publications</a>
+          <a href="{{ '/projects/' | relative_url }}">Projects</a>
+          <a href="{{ '/news/' | relative_url }}">News</a>
+          <a href="{{ '/contact/' | relative_url }}">Contact</a>
+
+        {% endif %}
       </nav>
+
+      <!-- Language selector -->
+      <div class="language-switch">
+
+        {% if current_lang == 'pt' %}
+
+          <a href="{{ page.translation_url | default: '/' | relative_url }}">EN</a>
+          <span>|</span>
+          <strong>PT</strong>
+
+        {% else %}
+
+          <strong>EN</strong>
+          <span>|</span>
+          <a href="{{ page.translation_url | default: '/pt/' | relative_url }}">PT</a>
+
+        {% endif %}
+
+      </div>
+
     </div>
   </header>
 
@@ -36,20 +81,31 @@
     {{ content }}
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-grid">
+
       <div>
         <strong>PANDAS Lab</strong>
-        <p>AI-driven materials discovery, synthesis, and autonomous experimentation.</p>
+
+        {% if current_lang == 'pt' %}
+          <p>Descoberta de materiais, síntese e experimentação autônoma orientadas por inteligência artificial.</p>
+        {% else %}
+          <p>AI-driven materials discovery, synthesis, and autonomous experimentation.</p>
+        {% endif %}
       </div>
+
       <div class="footer-links">
         <a href="https://github.com/pandas-unila">GitHub</a>
         <a href="https://www.instagram.com/pandas.lab.unila/">Instagram</a>
       </div>
+
     </div>
+
     <div class="container copyright">
       © {{ 'now' | date: "%Y" }} PANDAS Lab · UNILA
     </div>
   </footer>
+
 </body>
 </html>

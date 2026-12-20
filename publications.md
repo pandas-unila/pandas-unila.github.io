@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Publications"
+lang: en
 permalink: /publications/
 ---
 

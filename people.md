@@ -9,7 +9,7 @@ permalink: /people/
 <div class="people-grid">
   <div class="person-card">
     <img
-      src="https://pandas-unila.github.io/images/fabiobaum.jpeg"
+      src={{ '/assets/images/fabiobaum.jpeg' | relative_url }}
       alt="Fábio Baum"
       class="person-photo"
     >

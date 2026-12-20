@@ -6,14 +6,25 @@ permalink: /people/
 
 ## Principal Investigator
 
-### Fábio Baum
+## Principal Investigator
 
-Professor of Chemical Engineering at Universidade Federal da Integração Latino-Americana (UNILA).
-
-His research focuses on machine learning for materials science, nanomaterial synthesis, autonomous experimentation, and energy materials.
-
-[ORCID](#) · [Google Scholar](#) · [GitHub](https://github.com/fabio-baum)
-
+<div class="people-grid">
+  <div class="person-card">
+    <img
+      src="{{ '/assets/images/Fábio Baum - Picture - Iguassu.jpeg' | relative_url }}"
+      alt="Fábio Baum"
+      class="person-photo"
+    >
+    <h3>Fábio Baum</h3>
+    <p class="person-role">Principal Investigator</p>
+    <p>Professor of Chemical Engineering at Universidade Federal da Integração Latino-Americana (UNILA).</p>
+    <p>
+      <a href="https://orcid.org/0000-0003-4227-0124">ORCID</a> ·
+      <a href="https://scholar.google.com.br/citations?user=XJFZj6kAAAAJ&hl=en-US">Google Scholar</a> ·
+      <a href="https://github.com/fabio-baum">GitHub</a>
+    </p>
+  </div>
+</div>
 ## Students and researchers
 
 ### Students

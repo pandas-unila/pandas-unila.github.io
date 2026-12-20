@@ -11,7 +11,7 @@ permalink: /people/
 <div class="people-grid">
   <div class="person-card">
     <img
-      src="{{ '/assets/images/fabiobaum.jpg' | relative_url }}"
+      src="{{ '/images/fabiobaum.jpg' | relative_url }}"
       alt="Fábio Baum"
       class="person-photo"
     >

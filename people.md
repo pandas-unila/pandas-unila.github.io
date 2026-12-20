@@ -6,12 +6,10 @@ permalink: /people/
 
 ## Principal Investigator
 
-## Principal Investigator
-
 <div class="people-grid">
   <div class="person-card">
     <img
-      src="{{ '/images/fabiobaum.jpeg' | relative_url }}"
+      src="https://pandas-unila.github.io/images/fabiobaum.jpeg"
       alt="Fábio Baum"
       class="person-photo"
     >
@@ -25,6 +23,7 @@ permalink: /people/
     </p>
   </div>
 </div>
+
 ## Students and researchers
 
 ### Students

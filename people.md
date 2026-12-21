@@ -36,7 +36,7 @@ And yes, he believes that sometimes the machine really can do it better.</p>
 <div class="people-grid">
 
   <div class="person-card">
-    <img src="https://pandas-unila.github.io/images/Giovana.jpg"
+    <img src="https://pandas-unila.github.io/images/Giovana.jpeg"
          alt="Giovana da Costa Mattje"
          class="person-photo">
     <h3>Giovana da Costa Mattje</h3>

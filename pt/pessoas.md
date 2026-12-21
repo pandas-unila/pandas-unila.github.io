@@ -21,7 +21,7 @@ translation_url: /people/
     <p class="person-role">Coordenador</p>
     <p>Fábio Baum é Engenheiro Químico e Cientista de Materiais, interessado em tornar a descoberta de novos materiais mais inteligente, rápida e menos dependente da tentativa e erro.
 
-É professor de Engenharia Química na UNILA e doutor em Ciência dos Materiais pela UFRGS. Sua trajetória acadêmica inclui experiências de pesquisa no KAIST (Coreia do Sul), na University of Victoria (Canadá) e colaborações com o grupo do professor Lilo Pozzo, da University of Washington, que contribuíram para despertar seu interesse pela experimentação autônoma.
+É professor de Engenharia Química na UNILA e doutor em Ciência dos Materiais pela UFRGS. Sua trajetória acadêmica inclui experiências de pesquisa no KAIST (Coreia do Sul), na University of Victoria (Canadá) e pós-doutorado com o grupo da professora Lilo Pozzo, da University of Washington, que contribuíram para despertar seu interesse pela experimentação autônoma.
 
 Como fundador do PANDAS Lab, combina inteligência artificial, aprendizado de máquina e automação laboratorial para acelerar o desenvolvimento e a síntese de nanomateriais funcionais, especialmente para conversão e armazenamento de energia. Seu objetivo é levar a IA para além da análise de dados e aproximá-la da bancada experimental, permitindo que algoritmos ajudem a decidir não apenas o que sabemos, mas também qual experimento realizar em seguida.</p>
     <p>

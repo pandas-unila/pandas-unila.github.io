@@ -2,7 +2,7 @@
 layout: page
 title: "Pesquisa"
 lang: pt
-permalink: /pt/pesquisa/
+permalink: /pt/pesquisa2/
 translation_url: /research/
 ---
 

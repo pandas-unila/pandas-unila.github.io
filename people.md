@@ -16,7 +16,11 @@ permalink: /people/
     >
     <h3>Fábio Baum</h3>
     <p class="person-role">Principal Investigator</p>
-    <p>Professor of Chemical Engineering at Universidade Federal da Integração Latino-Americana (UNILA).</p>
+    <p>Fábio Baum is a Chemical Engineer and Materials Scientist interested in making materials discovery smarter, faster, and less dependent on trial and error.
+He is a Professor of Chemical Engineering at UNILA, Brazil, and holds a Ph.D. in Materials Science from UFRGS. His academic path includes research experiences at KAIST (South Korea), the University of Victoria (Canada), and collaborations with Professor Lilo Pozzo's group at the University of Washington, which helped shape his interest in autonomous experimentation.
+As founder of PANDAS Lab, he combines artificial intelligence, machine learning, and laboratory automation to accelerate the design and synthesis of functional nanomaterials, particularly for energy conversion and storage. His goal is to bring AI beyond data analysis and into the laboratory, where algorithms can help decide not only what we know, but what experiment to run next.
+
+And yes, he believes that sometimes the machine really can do it better.</p>
     <p>
       <a href="https://orcid.org/0000-0003-4227-0124">ORCID</a> ·
       <a href="https://scholar.google.com.br/citations?user=XJFZj6kAAAAJ&hl=en-US">Google Scholar</a> ·

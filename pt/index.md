@@ -10,7 +10,7 @@ title: "PANDAS Lab"
     Desenvolvemos abordagens baseadas em dados para a descoberta, síntese, caracterização, otimização e aplicação de materiais avançados.
   </p>
   <div class="hero-links">
-    <a class="button" href="{{ '/research/' | relative_url }}">Pesquisa</a>
+    <a class="button" href="{{ '/pt/pesquisa2.md/' | relative_url }}">Pesquisa</a>
     <a class="text-link" href="{{ '/publications/' | relative_url }}">Publicações →</a>
   </div>
 </section>

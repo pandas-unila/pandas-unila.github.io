@@ -41,7 +41,7 @@ Como fundador do PANDAS Lab, combina inteligÃªncia artificial, aprendizado de mÃ
 
   <div class="person-card">
     <img
-      src="https://pandas-unila.github.io/images/giovana-provisoria.jpg"
+      src="https://pandas-unila.github.io/images/Giovana.jpeg"
       alt="Giovana da Costa Mattje"
       class="person-photo"
     >

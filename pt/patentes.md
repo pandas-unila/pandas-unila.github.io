@@ -11,13 +11,17 @@ Patentes depositadas pelo PANDAS Lab e pelo Prof. Fábio Baum.
 
 **MÉTODO E SISTEMA PARA MAPEAMENTO DE DIAGRAMAS DE FASE E MEIO DE ARMAZENAMENTO LEGÍVEL POR COMPUTADOR NÃO TRANSITÓRIO**  
 Santos, Marcos José Leite; Silva, L. B. C.; **Baum, F.**; Niewierowski, M.; Gouvêa, Rogério Almeida 
+
 *Número de registro: BR10202603313*
+
 
 
 **MÉTODO PARA SÍNTESE DE PEROVSKITAS INORGÂNICAS, PEROVSKITAS INORGÂNICAS E SEU USO**  
 Leite Santos, Jacqueline F. ; Niewierowski, M. ; Santos, M. J. L. ; Gouvêa, Rogério A. ; **Baum, F.** 
 
 *Número de registro: BR10202601728*
+
+
 
 
 ## 2024
